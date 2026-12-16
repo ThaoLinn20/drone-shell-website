@@ -3,7 +3,7 @@ import fs from 'fs';
 import path from 'path';
 
 export default defineConfig({
-  base: './',
+  base: '/',
   resolve: {
     alias: {
       '@shell-drone/firework-engine': fs.existsSync(path.resolve(__dirname, '../firework-engine/src/index.js'))
@@ -20,7 +20,8 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        main: path.resolve(__dirname, 'index.html')
+        main: path.resolve(__dirname, 'index.html'),
+        vi: path.resolve(__dirname, 'vi/index.html')
       }
     }
   }

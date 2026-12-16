@@ -305,10 +305,21 @@ const btnFireRandom = document.getElementById('btn-fire-random');
 let currentActiveShowCard = null;
 let showDurationTotal = 0;
 
+const isViRoute =
+  typeof window !== 'undefined' && /^\/vi(\/|$)/.test(window.location.pathname);
+const pageDefaultLang = isViRoute
+  ? 'vi'
+  : document.documentElement.lang && translations[document.documentElement.lang]
+    ? document.documentElement.lang
+    : 'en';
+const savedLang =
+  typeof localStorage !== 'undefined'
+    ? localStorage.getItem('fdshow_web_lang')
+    : null;
 let currentLang =
-  (typeof localStorage !== 'undefined' &&
-    localStorage.getItem('fdshow_web_lang')) ||
-  'vi';
+  !isViRoute && (savedLang === 'ja' || savedLang === 'zh')
+    ? savedLang
+    : pageDefaultLang;
 
 function formatTime(seconds) {
   const s = Math.max(0, Math.floor(seconds || 0));
@@ -1092,7 +1103,7 @@ loadAndRenderShows();
 // (currentLang is initialized above)
 
 function applyLanguage(lang) {
-  currentLang = translations[lang] ? lang : 'vi';
+  currentLang = translations[lang] ? lang : pageDefaultLang;
   if (typeof localStorage !== 'undefined') {
     localStorage.setItem('fdshow_web_lang', currentLang);
   }
@@ -1177,6 +1188,19 @@ document.querySelectorAll('.lang-option-btn').forEach((btn) => {
   btn.addEventListener('click', (e) => {
     e.stopPropagation();
     const lang = btn.dataset.lang;
+    const isRouteLink = btn.tagName === 'A' && btn.getAttribute('href');
+    if (isRouteLink) {
+      const targetUrl = new URL(btn.getAttribute('href'), window.location.origin);
+      const currentPath = window.location.pathname.replace(/\/index\.html$/, '/');
+      const targetPath = targetUrl.pathname.replace(/\/index\.html$/, '/');
+      if (typeof localStorage !== 'undefined') {
+        localStorage.setItem('fdshow_web_lang', lang);
+      }
+      if (currentPath !== targetPath) {
+        return;
+      }
+      e.preventDefault();
+    }
     applyLanguage(lang);
     document.querySelectorAll('.nav-dropdown-wrap').forEach((wrap) => {
       wrap.classList.remove('is-open');

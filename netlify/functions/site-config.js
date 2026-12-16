@@ -17,15 +17,17 @@ function jsonResponse(data, status = 200, extraHeaders = {}) {
   });
 }
 
-function getAuthKey() {
-  return process.env.SHOWS_API_KEY || 'deo-co-key-dau-ma-tim';
-}
-
 function verifyAuth(req) {
   const authHeader = req.headers.get('authorization') || '';
-  const expectedKey = getAuthKey();
   const token = authHeader.replace(/^Bearer\s+/i, '').trim();
-  return token === expectedKey;
+  if (!token) return false;
+
+  const envKey = (process.env.SHOWS_API_KEY || '').trim();
+  if (!envKey) {
+    console.error('SHOWS_API_KEY is not configured on Netlify environment variables.');
+    return false;
+  }
+  return token === envKey;
 }
 
 function isSafeHttpUrl(value) {
