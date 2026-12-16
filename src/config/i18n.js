@@ -1,8 +1,8 @@
 /**
  * Internationalization (i18n) Configuration for FDShowStudio Web
  * Supported Languages:
- *   - vi: Tiếng Việt (Default)
- *   - en: English
+ *   - en: English (Global Default)
+ *   - vi: Tiếng Việt (/vi/)
  *   - ja: 日本語
  *   - zh: 繁體中文
  */
@@ -41,9 +41,14 @@ export const translations = {
 
     // Block 1: Intro
     intro_badge: 'Phần mềm thiết kế 3D',
+    intro_subtitle: 'Phần mềm Thiết kế & Mô phỏng Pháo hoa 3D Miễn phí',
     intro_bullet_1: 'Trình thiết kế, biên tập kịch bản pháo hoa',
     intro_bullet_2: 'Tùy biến hiệu ứng, hình khối và quỹ đạo bắn pháo hoa 3D',
     intro_desc: 'Mô phỏng 3D chân thực vật lý với pyrotechnic chuẩn xác, bộ công cụ biên kịch thân thiện và hệ thống thiết kế pháo hoa đa dạng không giới hạn loại mẫu.',
+    slide_1_caption: 'Không gian trải nghiệm 3D chân thực',
+    slide_2_caption: 'Tạo kịch bản pháo hoa chuyên nghiệp',
+    slide_3_caption: 'Thiết kế và lưu trữ mẫu pháo',
+    slide_4_caption: 'Lưu trữ và chia sẻ kịch bản',
     btn_download_new: 'Tải phiên bản mới',
     btn_experience_now: 'Trải nghiệm ngay',
     video_label: 'Video intro',
@@ -148,22 +153,27 @@ export const translations = {
 
     // Block 2: Software Features
     feat_badge: 'Software Features',
-    feat_title: 'Core Software Capabilities',
-    feat_subtitle: 'A professional suite of tools empowering you to design breathtaking 3D firework choreography.',
-    feat_1_title: 'Realistic 3D Experience Environment',
-    feat_1_desc: 'Vibrant 3D simulation with accurate pyrotechnic physics, free-camera navigation, realistic smoke lighting, and spatial audio.',
-    feat_2_title: 'Choreography & Timeline Scripting',
-    feat_2_desc: 'Professional multi-track timeline choreographing, precision musical beat matching, and real-time firing sequence coordination.',
-    feat_3_title: 'Firework Design & Shell Preset Storage',
-    feat_3_desc: 'Customizable firing trajectories (Wave Curve Trajectory), geometric structures, star particle counts, colors, and preset library.',
+    feat_title: 'Core Firework Simulator & Design Capabilities',
+    feat_subtitle: 'A complete pyrotechnic design suite empowering you to choreograph breathtaking 3D firework shows.',
+    feat_1_title: 'Realistic 3D Firework Simulation Engine',
+    feat_1_desc: 'Real-time 3D simulation with accurate pyrotechnic physics, free-camera navigation, dynamic smoke lighting, and spatial audio.',
+    feat_2_title: 'Music-Synced Choreography Timeline',
+    feat_2_desc: 'Professional multi-track timeline editor with precision audio beat matching and real-time pyromusical firing coordination.',
+    feat_3_title: 'Custom Firework Design & Shell Presets',
+    feat_3_desc: 'Customize wave curve launch trajectories, 3D burst shapes, star particle counts, colors, and reusable shell presets.',
     feat_4_title: 'Choreography Storage & Sharing',
-    feat_4_desc: 'Versatile choreography library, precision JSON import/export, and seamless sharing with the community.',
+    feat_4_desc: 'Versatile choreography library with precision JSON import/export for effortless show backup and community sharing.',
 
     // Block 1: Intro
-    intro_badge: '3D Design Suite',
-    intro_bullet_1: 'Firework choreography & timeline editor',
-    intro_bullet_2: 'Custom 3D firework shapes, active effects, and launch trajectories',
-    intro_desc: 'Realistic 3D physical simulation with accurate pyrotechnics, user-friendly scripting toolset, and versatile firework design system with unlimited templates.',
+    intro_badge: '3D Firework Simulator & Design',
+    intro_subtitle: 'Free 3D Firework Simulator & Firework Design Studio',
+    intro_bullet_1: 'Firework design & music-synced choreography timeline',
+    intro_bullet_2: 'Custom 3D firework shapes, pyrotechnic effects, and launch trajectories',
+    intro_desc: 'Free 3D firework simulator and pyromusical design software for Windows and Web. Choreograph realistic firework shows with physics-based bursts, smoke lighting, and unlimited custom shell presets.',
+    slide_1_caption: 'Realistic 3D firework simulation environment',
+    slide_2_caption: 'Professional firework show scripting & beat sync',
+    slide_3_caption: 'Custom firework shell design & preset library',
+    slide_4_caption: 'Save and share firework show scripts in JSON',
     btn_download_new: 'Download Latest Release',
     btn_experience_now: 'Experience Live',
     video_label: 'Intro Video',
@@ -281,9 +291,14 @@ export const translations = {
 
     // Block 1: Intro
     intro_badge: '3Dデザインソフトウェア',
+    intro_subtitle: '無料3D花火シミュレーター＆花火デザインスタジオ',
     intro_bullet_1: '花火ショーの設計・タイムライン編集ソフト',
     intro_bullet_2: '3D花火の形状・エフェクト・打ち上げ軌道を自在にカスタマイズ',
     intro_desc: '正確な火薬物理シミュレーションによるリアルな3D物理表現、使いやすい脚本作成ツールセット、制限のない多様な花火デザインシステム。',
+    slide_1_caption: 'リアルな3D花火シミュレーション空間',
+    slide_2_caption: 'プロ仕様の花火ショー演出＆ビート同期',
+    slide_3_caption: 'オリジナル花火デザイン＆プリセット保存',
+    slide_4_caption: 'JSON形式でショー脚本を保存・共有',
     btn_download_new: '最新版をダウンロード',
     btn_experience_now: '今すぐ体験する',
     video_label: '紹介動画',
@@ -401,9 +416,14 @@ export const translations = {
 
     // Block 1: Intro
     intro_badge: '3D 設計軟體',
+    intro_subtitle: '免費 3D 煙火模擬器與煙火設計工作室',
     intro_bullet_1: '煙花表演設計與時間軸編輯器',
     intro_bullet_2: '自訂 3D 煙火造型、動態特效與發射軌跡',
     intro_desc: '具備精準煙火物理學的逼真 3D 物理模擬、親切易用的劇本編排工具組，以及無限制範本的多元煙花設計系統。',
+    slide_1_caption: '逼真的 3D 煙火模擬體驗空間',
+    slide_2_caption: '專業級煙火秀編排與音樂節拍同步',
+    slide_3_caption: '自訂煙火造型設計與預設庫',
+    slide_4_caption: '儲存與分享 JSON 煙火表演劇本',
     btn_download_new: '下載最新版本',
     btn_experience_now: '立即體驗',
     video_label: '介紹影片',
@@ -492,8 +512,8 @@ export const translations = {
 /**
  * Get translated text for a given key and language.
  */
-export function t(key, lang = 'vi', params = {}) {
-  const targetLang = translations[lang] ? lang : 'vi';
+export function t(key, lang = 'en', params = {}) {
+  const targetLang = translations[lang] ? lang : 'en';
   let text = translations[targetLang][key] || translations['en']?.[key] || translations['vi']?.[key] || key;
   if (params && typeof params === 'object') {
     Object.keys(params).forEach((paramKey) => {
@@ -506,17 +526,17 @@ export function t(key, lang = 'vi', params = {}) {
 /**
  * Audio modal dynamic description formatting
  */
-export function getAudioModalDesc(showName, audioFile, lang = 'vi') {
+export function getAudioModalDesc(showName, audioFile, lang = 'en') {
   switch (lang) {
-    case 'en':
-      return `This show script is synchronized with <strong>${showName}</strong> (${audioFile}). To respect international music copyright laws, MP3 files are not stored on our server.`;
+    case 'vi':
+      return `Kịch bản này được dàn dựng đồng bộ với bài hát <strong>${showName}</strong> (${audioFile}). Nhằm tôn trọng và tuân thủ bản quyền âm nhạc quốc tế, trang web không lưu trữ tệp MP3 này trên máy chủ.`;
     case 'ja':
       return `このショースクリプトは楽曲 <strong>${showName}</strong> (${audioFile}) と完全同期して制作されています。国際著作権法を遵守するため、MP3ファイルは当サーバー上に保存されておりません。`;
     case 'zh':
       return `此表演劇本與音樂 <strong>${showName}</strong> (${audioFile}) 同步編排。為尊重國際音樂版權法規，本站伺服器不儲存該 MP3 檔案。`;
-    case 'vi':
+    case 'en':
     default:
-      return `Kịch bản này được dàn dựng đồng bộ với bài hát <strong>${showName}</strong> (${audioFile}). Nhằm tôn trọng và tuân thủ bản quyền âm nhạc quốc tế, trang web không lưu trữ tệp MP3 này trên máy chủ.`;
+      return `This show script is synchronized with <strong>${showName}</strong> (${audioFile}). To respect international music copyright laws, MP3 files are not stored on our server.`;
   }
 }
 
